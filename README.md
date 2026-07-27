@@ -1,16 +1,13 @@
-## Hi there 👋
+Hi, I'm DINDUKURTI MUKESH -  👋
+*Python
 
-<!--
-**dmukesh0306/dmukesh0306** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔭 Current project: *ToDO APP* (Auth + Django + MySQL)
+✅ I write tests with pytest and use GitHub Actions (CI)
+🌱 Learning:  system design basics
+🌐 Portfolio/LinkedIn:https://www.linkedin.com/in/dindukurti-mukesh-3d06m2006
 
-Here are some ideas to get you started:
+Tech
+Python, REST API, Django, React, JavaScript, HTML/CSS, PostgreSQL, Git, Docker, Pytest, GitHub Actions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects (Pinned below)
+1. carrer_compass
